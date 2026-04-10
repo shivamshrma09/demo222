@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@source "./shared";
+
+@keyframes pulseBg {
+  0%, 100% { color: #0E9384; }
+  50% { color: rgba(14, 147, 132, 0.6); }
+}
+
+.animate-pulse-bg {
+  animation: pulseBg 0.8s ease-in-out infinite;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  color: #08060d;
+  font-family: 'Public Sans', sans-serif;
+}
